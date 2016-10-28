@@ -5,3 +5,8 @@ Se decide el orden sumando todos los puntos de ataque de todos los personajes qu
 ### Orden de ataque dentro del batallón
 
 Es indistinto, será el caso en el que se ingresaron en la "lista" del batallón
+____________________________
+
+### Personaje que abandona una batalla
+
+Será penalizado con la pérdida de un item, cuál item?? el peor?, el último asignado?
