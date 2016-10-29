@@ -8,8 +8,8 @@ direction: dirección en la que se mueve.
 Mensaje: Ataque
 userId: numero del personaje que pelea.
 e.keyCode =  tecla que pulsa.
-posX: pos x del jugador que ha mandado el mensaje.
-posY: pos y del jugador que ha mandado el mensaje.
+posX: pos x del personaje en el campo de batalla.
+posY: pos y del personaje en el campo de batalla.
 direccion: dirección donde se encuentra el personaje.
 
 //No se elije el item
@@ -39,15 +39,16 @@ hechizo: indice del hechizo
 
 Mensaje: Login
 userId: id del jugador.
-nickName: nombre del usuario.
+pass: contraseña para acceder al juego.
 
 Mensaje: Logout
 userId: id del jugador.
-nickName: nombre del usuario.
 
 Mensaje: Agarrar item
 userId: numero del personaje que va agarrar el item.
 itemId: numero del item que se agarra.
 
+Mensaje: Tirar item
+itemId: numero del item que se va a tirar.
 
 
