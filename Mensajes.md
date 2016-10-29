@@ -33,6 +33,14 @@ Mensaje: Formar alianza
 personajeId: numero del personaje que va a formar la alianza.
 alianzaId: numero de la alianza.
 
+Mensaje:Abandonar alianza
+personajeId: numero del personaje que va a abandonar la alianza.
+alianzaId: numero de la alianza que se va abandonar.
+
+Mensaje: Traicionar a la alianza
+personajeId: numero del personaje que va a traicionar a la alianza.
+alianzaId: numero de la alianza que se traiciona.
+
 Mensaje: Realizar hechizo
 personajeId: numero del personaje mago.
 hechizoId: indice del hechizo
