@@ -45,5 +45,9 @@ Mensaje: Logout
 userId: id del jugador.
 nickName: nombre del usuario.
 
+Mensaje: Agarrar item
+userId: numero del personaje que va agarrar el item.
+itemId: numero del item que se agarra.
+
 
 
