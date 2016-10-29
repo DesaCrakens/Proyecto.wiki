@@ -79,4 +79,3 @@ hechizoId: indice del hechizo
 Mensaje:Ser atacado
 personajeAtacadoId: numero del personaje que es atacado.
 personajeAtacanteId: numero del personaje que ataca.
-
